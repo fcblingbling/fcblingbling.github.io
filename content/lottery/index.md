@@ -3,24 +3,10 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: d404cd46f2bcc86e80b090ffba76882da7105be067c9f948fa8e53857d2b2fe5
+fingerprint: 83ce467187678998e885c0ad72be829a24558b13c96281fb5404889d6e4f0977
 ---
-Arvonta suoritettu 29.11.2026 klo 14.42.45
+Arvonta suoritettu 30.11.2026 klo 0.17.44
 
-
-
-## 29.11. Säbä 18-19
-
-### Kahden tiimin jaot
-
-#### Tiimi 1: Orkut
-
-
-#### Tiimi 2: Sinkut
-
-
-
-***
 
 
 ## 30.11. Futsal 17.30-18.30
@@ -29,12 +15,14 @@ Arvonta suoritettu 29.11.2026 klo 14.42.45
 
 #### Tiimi 1: Orkut
 * Juulia
+* Kati-Aurora
 * Laura V
-* Marika M
+* Maarit A
 
 #### Tiimi 2: Sinkut
 * Irma N
-* Kati-Aurora
+* Marika M
+* Piia R
 * Tuija S
 
 
@@ -42,14 +30,16 @@ Arvonta suoritettu 29.11.2026 klo 14.42.45
 
 #### Tiimi 1: Orkut
 * Laura V
+* Marika M
 * Tuija S
 
 #### Tiimi 2: Sinkut
+* Irma N
 * Juulia
-* Kati-Aurora
+* Maarit A
 
 #### Tiimi 3: Keltsit
-* Irma N
-* Marika M
+* Kati-Aurora
+* Piia R
 
 
