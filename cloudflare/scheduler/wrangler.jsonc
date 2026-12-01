@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "fcblingbling-scheduler",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-27",
+  "triggers": {
+    "crons": ["0 5 * * *", "0 */4 * * *"]
+  }
+}

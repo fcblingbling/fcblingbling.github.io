@@ -9,3 +9,4 @@ content/unelma
 
 .envrc
 .DS_Store
+node_modules/
