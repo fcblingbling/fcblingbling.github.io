@@ -3,13 +3,10 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: 1fec3eeaddf561a46565b1c0a8c6914e2909bc5817dc8134fd2fa614df80bdf5
+fingerprint: ceff5e3734ff675c3874f1e1e1b7ac36a1658fc8a04f37fbed4c8d2c790114b9
 ---
-Arvonta suoritettu 3.12.2026 klo 19.34.21
+Arvonta suoritettu 4.12.2026 klo 12.00.50
 
-## Tapahtuman tiedot ei saatavilla
-
-***
 
 
 ## 6.12. Säbä 18-19
@@ -17,7 +14,7 @@ Arvonta suoritettu 3.12.2026 klo 19.34.21
 ### Kahden tiimin jaot
 
 #### Tiimi 1: Orkut
-* Päivi K
+
 
 #### Tiimi 2: Sinkut
 
