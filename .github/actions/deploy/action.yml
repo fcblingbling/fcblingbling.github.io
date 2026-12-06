@@ -8,12 +8,12 @@ runs:
   using: "composite"
   steps:
     - name: Setup Hugo
-      uses: peaceiris/actions-hugo@v2
+      uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
       with:
         hugo-version: "0.152.2"
         extended: true
 
-    - uses: actions/setup-node@v3
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: "22.x"
     - name: generate files
@@ -26,7 +26,7 @@ runs:
       run: hugo --minify
 
     - name: Deploy
-      uses: peaceiris/actions-gh-pages@v3
+      uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
       with:
         github_token: ${{ inputs.TOKEN }}
         publish_dir: ./public
