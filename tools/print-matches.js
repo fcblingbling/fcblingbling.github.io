@@ -2,8 +2,17 @@ const fs = require("fs");
 const fetchMatches = require('./fetch-matches')
 const { createFolder } = require("./utils")
 
-const addMatches = async (latest, competitionId, categoryId, season, seriesName) => {
-  const matches = await fetchMatches(competitionId, categoryId)
+const addMatches = async (title, latest, competitionId, categoryId, season, seriesName) => {
+  let matches;
+  try {
+    matches = await fetchMatches(competitionId, categoryId)
+  } catch (error) {
+    if (error.code !== 'TORNEOPAL_API_ERROR') {
+      throw error;
+    }
+    console.warn(`::warning::Unable to update ${title} ${season}; keeping the existing page. ${error.message}`);
+    return null;
+  }
   if (!matches.matches) {
     return ''
   }
@@ -46,7 +55,7 @@ module.exports = async (
       continue
     }
     const { latest, competitionId, categoryId, season: seasonName, shortName, seriesName } = season;
-    const matches = await addMatches(latest, competitionId, categoryId, seasonName, seriesName)
+    const matches = await addMatches(title, latest, competitionId, categoryId, seasonName, seriesName)
     if (!matches) {
       break
     }
