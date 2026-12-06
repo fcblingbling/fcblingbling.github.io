@@ -3,9 +3,9 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: ede9ebde6b5a4e3469a14337257229294d2b08d09177c6d7285558fb40b7962a
+fingerprint: f263cf958296192368d79b4ecb29762f87292a8d955a83d8f2f47107c47b5116
 ---
-Arvonta suoritettu 6.12.2026 klo 14.00.54
+Arvonta suoritettu 6.12.2026 klo 17.00.55
 
 
 
@@ -28,13 +28,28 @@ Arvonta suoritettu 6.12.2026 klo 14.00.54
 ### Kahden tiimin jaot
 
 #### Tiimi 1: Orkut
+* Emmi Å
+* Irma N
 * Kristiina K
-* Maarit A
-* Päivi K
 
 #### Tiimi 2: Sinkut
+* Maarit A
+* Marika M
+* Päivi K
+
+
+### Kolmen tiimin jaot
+
+#### Tiimi 1: Orkut
 * Irma N
 * Marika M
 
+#### Tiimi 2: Sinkut
+* Emmi Å
+* Maarit A
+
+#### Tiimi 3: Keltsit
+* Kristiina K
+* Päivi K
 
 
