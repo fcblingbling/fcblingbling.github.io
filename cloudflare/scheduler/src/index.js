@@ -4,14 +4,24 @@ import { Octokit } from "@octokit/rest";
 const owner = "fcblingbling";
 const repository = "fcblingbling.github.io";
 const branch = "main";
+const apiVersion = "2026-03-10";
+const finlandHourFormatter = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Europe/Helsinki",
+  hour: "2-digit",
+  hourCycle: "h23",
+});
 
 const workflowsByCron = {
   "0 5 * * *": {
     file: "deploy.yml",
     inputs: { fetch_facebook: true },
   },
-  "0 */4 * * *": {
+  "0 6 * * *": {
     file: "lottery.yml",
+  },
+  "0 11-18 * * *": {
+    file: "lottery.yml",
+    finlandHourWindow: [14, 20],
   },
 };
 
@@ -20,6 +30,16 @@ export default {
     const workflow = workflowsByCron[controller.cron];
     if (!workflow) {
       throw new Error(`No workflow configured for cron "${controller.cron}"`);
+    }
+
+    if (workflow.finlandHourWindow) {
+      const localHour = Number(
+        finlandHourFormatter.format(new Date(controller.scheduledTime)),
+      );
+      const [startHour, endHour] = workflow.finlandHourWindow;
+      if (localHour < startHour || localHour > endHour) {
+        return;
+      }
     }
 
     const requiredBindings = [
@@ -46,6 +66,9 @@ export default {
         privateKey: env.GITHUB_APP_PRIVATE_KEY,
         installationId,
       },
+    });
+    octokit.hook.before("request", (options) => {
+      options.headers["X-GitHub-Api-Version"] = apiVersion;
     });
 
     await octokit.rest.actions.createWorkflowDispatch({
