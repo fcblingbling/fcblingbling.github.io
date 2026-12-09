@@ -3,9 +3,9 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: 7bdb80046a97023373b8e236083716200a116176c208d8d3243570d960607a49
+fingerprint: 865c57047e96a39e165ab5984b4fb8047a82da035d55f73f15a5b8cd9732c68e
 ---
-Arvonta suoritettu 9.12.2026 klo 15.00.58
+Arvonta suoritettu 9.12.2026 klo 16.00.56
 
 ## Tapahtuman tiedot ei saatavilla
 
