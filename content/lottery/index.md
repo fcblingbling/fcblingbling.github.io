@@ -3,9 +3,9 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: 849e651ad29d1c9bdbd0cd654d71b1e845bf703e452b47609795da18b47e5a63
+fingerprint: 4d91e9dc2e7f28577918e6ed0295cd46a77cadb6dbcd4c45f654ae447cc3da44
 ---
-Arvonta suoritettu 11.12.2026 klo 14.00.55
+Arvonta suoritettu 12.12.2026 klo 14.00.55
 
 
 
@@ -14,10 +14,11 @@ Arvonta suoritettu 11.12.2026 klo 14.00.55
 ### Kahden tiimin jaot
 
 #### Tiimi 1: Orkut
+* Irma N
 * Marika M
 
 #### Tiimi 2: Sinkut
-* Irma N
+* Maarit A
 
 
 
