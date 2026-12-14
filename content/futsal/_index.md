@@ -13,13 +13,13 @@ layout: single
 ### Taulukko
 | # | Joukkue | Pisteet |
 |---|---------| ---|
-|1 | FC Jatkoaika | 6 |
-|2 | FC Tesma | 6 |
-|3 | YIlves Naiset Harraste | 6 |
-|4 | Fc Fun | 3 |
-|5 | Apassit | 3 |
-|6 | FC Pussycats | 0 |
-|7 | Roiske Ladies | 0 |
+|1 | FC Jatkoaika | 12 |
+|2 | Apassit | 9 |
+|3 | FC Tesma | 9 |
+|4 | YIlves Naiset Harraste | 9 |
+|5 | FC Pussycats | 4 |
+|6 | Fc Fun | 3 |
+|7 | Roiske Ladies | 1 |
 | **8** | **FC Bling Bling** | **0** |
 
 ### Pelit
@@ -29,9 +29,9 @@ layout: single
 * *su 29.11.2026*:\
   FC Bling Bling – Fc Fun **1–4** 
 * *su 13.12.2026*:\
-  FC Bling Bling – FC Jatkoaika  
+  FC Bling Bling – FC Jatkoaika **0–10** 
 * *su 13.12.2026*:\
-  YIlves Naiset Harraste – FC Bling Bling  
+  YIlves Naiset Harraste – FC Bling Bling **2–0** 
 * *su 3.1.2027*:\
   FC Bling Bling – FC Tesma  
 * *su 3.1.2027*:\
