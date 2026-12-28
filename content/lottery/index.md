@@ -3,9 +3,9 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: 901ab8493f88ef86ade2f387d208fa86ec6e953ff6d91aa8ce7ea96a3d6e0699
+fingerprint: bd99cbc108d7e10533b63e2bd020306ef352ad8f348f5d8ad413c1639e802488
 ---
-Arvonta suoritettu 28.12.2026 klo 15.01.18
+Arvonta suoritettu 28.12.2026 klo 16.01.00
 
 
 
@@ -15,37 +15,35 @@ Arvonta suoritettu 28.12.2026 klo 15.01.18
 
 #### Tiimi 1: Orkut
 * Irma N
+* Jenna
+* Karin P
 * Kati-Aurora
 * Laura V
-* Maarit A
-* Marika K
-* Marika M
 
 #### Tiimi 2: Sinkut
-* Jenna
 * Jenni T
-* Karin P
 * Katriina K
 * Kristiina K
+* Maarit A
+* Marika M
 
 
 ### Kolmen tiimin jaot
 
 #### Tiimi 1: Orkut
 * Irma N
+* Karin P
 * Kati-Aurora
-* Maarit A
-* Marika K
+* Marika M
 
 #### Tiimi 2: Sinkut
 * Jenna
 * Jenni T
-* Katriina K
-* Marika M
+* Kristiina K
 
 #### Tiimi 3: Keltsit
-* Karin P
-* Kristiina K
+* Katriina K
 * Laura V
+* Maarit A
 
 
