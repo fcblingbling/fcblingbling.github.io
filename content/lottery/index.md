@@ -3,47 +3,39 @@ title: Marikan arvontakone
 comments: false
 aliases:
   - arvontakone
-fingerprint: 04f291ebbc4e2035b5a78b7ed9c55a6dc765014785ea1c0cabb906910002505f
+fingerprint: 3b888a2752233ae6cb6582622f726212c9b30878f923043fdf117490ee0915a1
 ---
-Arvonta suoritettu 28.12.2026 klo 17.01.01
+Arvonta suoritettu 29.12.2026 klo 8.01.12
 
 
 
-## 28.12. Futsal 17.30-18.30
+## 29.12. Ulkohöntsyt 17.30-18.30
 
 ### Kahden tiimin jaot
 
 #### Tiimi 1: Orkut
-* Karin P
 * Kati-Aurora
-* Kristiina K
 * Laura V
-* Marika M
+* Reeta K
 
 #### Tiimi 2: Sinkut
-* Jenna
-* Jenni T
-* Katriina K
-* Maarit A
-* Reeta K
+* Karin P
+* Mimmi
+* Tanja V
 
 
 ### Kolmen tiimin jaot
 
 #### Tiimi 1: Orkut
-* Karin P
-* Maarit A
-* Marika M
-* Reeta K
+* Kati-Aurora
+* Mimmi
 
 #### Tiimi 2: Sinkut
-* Jenni T
-* Kati-Aurora
-* Laura V
+* Reeta K
+* Tanja V
 
 #### Tiimi 3: Keltsit
-* Jenna
-* Katriina K
-* Kristiina K
+* Karin P
+* Laura V
 
 
